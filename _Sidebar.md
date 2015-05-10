@@ -1,4 +1,4 @@
-[Introduction](https://github.com/chrisjsewell/PyGauss/wiki#python-gaussian-analysis-tool-pygauss)
+[Introduction](https://github.com/chrisjsewell/PyGauss/wiki#introduction)
 
 [Installation](https://github.com/chrisjsewell/PyGauss/wiki#instillation)
 
