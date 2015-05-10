@@ -1,0 +1,1 @@
+[Install](https://github.com/chrisjsewell/PyGauss/wiki#instillation)
